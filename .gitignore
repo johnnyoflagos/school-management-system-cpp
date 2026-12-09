@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+student.txt
+teacher.txt
+temp.txt
+demo/
